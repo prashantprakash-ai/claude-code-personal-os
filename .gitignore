@@ -1,0 +1,7 @@
+# your real plans and notes stay local
+tasks/*.md
+!tasks/.gitkeep
+memory/daily/*.md
+memory/weekly/*.md
+.env
+.DS_Store
